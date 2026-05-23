@@ -29,7 +29,7 @@ A professional Data Science project focused on **Iris Flower Classification** us
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/JINAY2910/synent-task2-datavisualization-jinayshah.git
 cd synent-task2-datavisualization-jinayshah
 ```
 
